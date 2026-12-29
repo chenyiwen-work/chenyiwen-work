@@ -4,7 +4,7 @@ The ASCII header and navigation are custom artwork inspired by [ignaciochiappero
 
 ## Header
 
-Edit `scripts/render.py` and run `python scripts/render.py` to regenerate the header and navigation. They use transparent backgrounds and support reduced motion.
+Edit `scripts/render.py` and run `python scripts/render.py` to regenerate the header and navigation. The eight transparent SVGs use the existing ASCII portrait, an orbital dial and color-coded navigation. The ring, signal, beacon and cursor respect reduced motion. Keep the expandable text profile in README.md in sync with the header for narrow screens.
 
 ## Pac-Man contribution calendar
 
